@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430px" height="900px" viewBox="0 0 430 900">
+ <rect width="430" height="900" fill="#FAF9F6"/>
+ <text x="30" y="49" font-family="DM Sans,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#242820">MAISON</text>
+ <text x="30" y="91" font-family="DM Sans,Arial,sans-serif" font-size="10" letter-spacing="1.2" fill="#595E54">FOR PROPERTY OWNERS</text>
+ <text x="30" y="136" font-family="Instrument Serif,Georgia,serif" font-size="36" fill="#242820">Share your residence</text>
+ <text x="30" y="166" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#595E54">Step 1 of 2 · Enter property details</text>
+ <text x="30" y="216" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#242820">Your name</text><rect x="30" y="227" width="370" height="42" rx="4" fill="#FFFFFF" stroke="#D8DAD1"/>
+ <text x="30" y="301" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#242820">Email address</text><rect x="30" y="312" width="370" height="42" rx="4" fill="#FFFFFF" stroke="#D8DAD1"/>
+ <text x="30" y="386" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#242820">Property name</text><rect x="30" y="397" width="370" height="42" rx="4" fill="#FFFFFF" stroke="#D8DAD1"/><text x="44" y="423" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#595E54">Villa by the sea</text>
+ <text x="30" y="471" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#242820">Destination</text><rect x="30" y="482" width="370" height="42" rx="4" fill="#FFFFFF" stroke="#D8DAD1"/><text x="44" y="508" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#595E54">Costa Blanca</text>
+ <text x="30" y="556" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#242820">Property type</text><rect x="30" y="567" width="174" height="42" rx="4" fill="#FFFFFF" stroke="#D8DAD1"/><text x="44" y="593" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#242820">Villa</text>
+ <text x="222" y="556" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#242820">Bedrooms · bathrooms</text><rect x="222" y="567" width="178" height="42" rx="4" fill="#FFFFFF" stroke="#D8DAD1"/><text x="236" y="593" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#242820">4 · 3</text>
+ <text x="30" y="641" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#242820">Asking price · EUR</text><rect x="30" y="652" width="174" height="42" rx="4" fill="#FFFFFF" stroke="#D8DAD1"/><text x="44" y="678" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#242820">2,500,000</text>
+ <text x="222" y="641" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#242820">Area · m²</text><rect x="222" y="652" width="178" height="42" rx="4" fill="#FFFFFF" stroke="#D8DAD1"/><text x="236" y="678" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#242820">320</text>
+ <text x="30" y="726" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#242820">Description</text><rect x="30" y="737" width="370" height="55" rx="4" fill="#FFFFFF" stroke="#D8DAD1"/><text x="44" y="761" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#595E54">Describe the home and its setting</text>
+ <text x="30" y="822" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#595E54">Photographs are optional in this course demo</text>
+ <rect x="30" y="840" width="370" height="42" rx="4" fill="#303D31"/><text x="215" y="866" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Review listing</text>
+</svg>

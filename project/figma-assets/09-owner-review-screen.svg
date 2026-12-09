@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="430px" height="900px" viewBox="0 0 430 900">
+ <rect width="430" height="900" fill="#FAF9F6"/>
+ <text x="30" y="49" font-family="DM Sans,Arial,sans-serif" font-size="18" font-weight="700" letter-spacing="2" fill="#242820">MAISON</text>
+ <text x="30" y="91" font-family="DM Sans,Arial,sans-serif" font-size="10" letter-spacing="1.2" fill="#595E54">REVIEW YOUR LISTING</text>
+ <text x="30" y="139" font-family="Instrument Serif,Georgia,serif" font-size="38" fill="#242820">Villa by the sea</text>
+ <text x="30" y="169" font-family="DM Sans,Arial,sans-serif" font-size="14" fill="#595E54">Costa Blanca · Villa</text>
+ <rect x="30" y="198" width="370" height="250" rx="3" fill="#ECEFE7"/><path d="M30 397 L132 306 L207 370 L270 292 L400 397Z" fill="#D8DAD1"/><circle cx="331" cy="257" r="24" fill="#FFFFFF"/><text x="215" y="426" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="12" fill="#595E54">Property photograph preview</text>
+ <text x="30" y="493" font-family="DM Sans,Arial,sans-serif" font-size="20" font-weight="700" fill="#242820">€2,500,000</text>
+ <text x="30" y="523" font-family="DM Sans,Arial,sans-serif" font-size="14" fill="#595E54">4 bedrooms · 3 bathrooms · 320 m²</text>
+ <line x1="30" y1="550" x2="400" y2="550" stroke="#D8DAD1"/>
+ <text x="30" y="581" font-family="DM Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#242820">ABOUT THE RESIDENCE</text>
+ <text x="30" y="612" font-family="DM Sans,Arial,sans-serif" font-size="14" fill="#595E54">A Mediterranean home with shaded terraces</text><text x="30" y="635" font-family="DM Sans,Arial,sans-serif" font-size="14" fill="#595E54">and a garden courtyard.</text>
+ <rect x="30" y="676" width="370" height="62" rx="4" fill="#ECEFE7"/><text x="48" y="702" font-family="DM Sans,Arial,sans-serif" font-size="12" font-weight="700" fill="#242820">Check these details before publishing.</text><text x="48" y="722" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#595E54">You can return and edit any field.</text>
+ <rect x="30" y="774" width="146" height="48" rx="4" fill="#FFFFFF" stroke="#D8DAD1"/><text x="103" y="804" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="13" fill="#242820">Edit details</text>
+ <rect x="190" y="774" width="210" height="48" rx="4" fill="#303D31"/><text x="295" y="804" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Publish listing</text>
+ <text x="30" y="858" font-family="DM Sans,Arial,sans-serif" font-size="11" fill="#595E54">Sample listing details for the interactive prototype</text>
+</svg>
