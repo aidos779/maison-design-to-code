@@ -6,7 +6,13 @@ const routes = [
   ["Destinations", "destinations"],
   ["Private advisory", "advisory"],
 ];
-export function Navigation({ enquire }: { enquire: () => void }) {
+export function Navigation({
+  enquire,
+  listProperty,
+}: {
+  enquire: () => void;
+  listProperty: () => void;
+}) {
   const [open, setOpen] = useState(false);
   const links = routes.map(([label, id]) => (
     <a key={id} href={"#" + id} onClick={() => setOpen(false)}>
@@ -22,6 +28,9 @@ export function Navigation({ enquire }: { enquire: () => void }) {
         {links}
       </nav>
       <div className="desktop-action">
+        <Button kind="outline" onClick={listProperty}>
+          List your property
+        </Button>
         <Button kind="outline" onClick={enquire}>
           Enquire
         </Button>
@@ -37,6 +46,14 @@ export function Navigation({ enquire }: { enquire: () => void }) {
       {open && (
         <nav id="mobile-links" aria-label="Mobile" className="mobile-links">
           {links}
+          <button
+            onClick={() => {
+              setOpen(false);
+              listProperty();
+            }}
+          >
+            List your property
+          </button>
           <button
             onClick={() => {
               setOpen(false);

@@ -1,4 +1,20 @@
-export const residences = [
+export type Residence = {
+  name: string;
+  place: string;
+  country: string;
+  type: string;
+  price: number;
+  beds: number;
+  baths: number;
+  area: number;
+  image: string;
+  destinationImage: string;
+  alt: string;
+  destinationAlt: string;
+  description: string;
+};
+
+export const residences: Residence[] = [
   {
     name: "Casa de los Pinos",
     place: "Costa Blanca",
@@ -47,8 +63,7 @@ export const residences = [
     description:
       "Generous windows bring daylight into this city apartment, with space to entertain and a quieter private wing.",
   },
-] as const;
-export type Residence = (typeof residences)[number];
+];
 export type Filters = { place: string; type: string; price: string };
 export const emptyFilters: Filters = { place: "", type: "", price: "" };
 export const money = (value: number) =>

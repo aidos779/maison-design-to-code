@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600px" height="1000px" viewBox="0 0 1600 1000">
+  <rect width="1600" height="1000" fill="#FAF9F6"/>
+  <text x="80" y="82" font-family="DM Sans,Arial" font-size="20" font-weight="700" letter-spacing="2" fill="#303D31">MAISON · UX FLOWS</text>
+  <text x="80" y="142" font-family="Instrument Serif,Georgia" font-size="54" fill="#242820">Two roles. Two clear journeys.</text>
+  <text x="80" y="184" font-family="DM Sans,Arial" font-size="22" fill="#595E54">Buyer discovery and owner publication use the same premium catalogue.</text>
+  <line x1="800" y1="236" x2="800" y2="890" stroke="#D8DAD1" stroke-width="2"/>
+  <text x="80" y="264" font-family="DM Sans,Arial" font-size="20" font-weight="700" letter-spacing="1.5" fill="#303D31">BUYER</text>
+  <text x="850" y="264" font-family="DM Sans,Arial" font-size="20" font-weight="700" letter-spacing="1.5" fill="#303D31">PROPERTY OWNER</text>
+  <text x="80" y="302" font-family="DM Sans,Arial" font-size="16" fill="#595E54">Goal: find a suitable home and enquire</text>
+  <text x="850" y="302" font-family="DM Sans,Arial" font-size="16" fill="#595E54">Goal: create, review and publish a residence</text>
+  <g font-family="DM Sans,Arial" font-size="17" font-weight="600" fill="#242820" text-anchor="middle">
+    <rect x="80" y="350" width="290" height="78" rx="7" fill="#FFFFFF" stroke="#D8DAD1"/><text x="225" y="396">Browse residences</text>
+    <rect x="425" y="350" width="290" height="78" rx="7" fill="#FFFFFF" stroke="#D8DAD1"/><text x="570" y="396">Filter by place, type, price</text>
+    <rect x="425" y="480" width="290" height="78" rx="7" fill="#ECEFE7" stroke="#D8DAD1"/><text x="570" y="526">Review property details</text>
+    <rect x="80" y="480" width="290" height="78" rx="7" fill="#FFFFFF" stroke="#D8DAD1"/><text x="225" y="526">Select a residence</text>
+    <rect x="80" y="610" width="290" height="78" rx="7" fill="#FFFFFF" stroke="#D8DAD1"/><text x="225" y="656">Write an enquiry</text>
+    <rect x="425" y="610" width="290" height="78" rx="7" fill="#303D31"/><text x="570" y="656" fill="#FFFFFF">Download enquiry brief</text>
+    <rect x="850" y="350" width="290" height="78" rx="7" fill="#FFFFFF" stroke="#D8DAD1"/><text x="995" y="396">Choose “List your property”</text>
+    <rect x="1190" y="350" width="290" height="78" rx="7" fill="#FFFFFF" stroke="#D8DAD1"/><text x="1335" y="396">Enter owner contact</text>
+    <rect x="1190" y="480" width="290" height="78" rx="7" fill="#FFFFFF" stroke="#D8DAD1"/><text x="1335" y="526">Add residence details</text>
+    <rect x="850" y="480" width="290" height="78" rx="7" fill="#ECEFE7" stroke="#D8DAD1"/><text x="995" y="526">Add photos if available</text>
+    <rect x="850" y="610" width="290" height="78" rx="7" fill="#ECEFE7" stroke="#D8DAD1"/><text x="995" y="656">Review listing preview</text>
+    <rect x="1190" y="610" width="290" height="78" rx="7" fill="#303D31"/><text x="1335" y="656" fill="#FFFFFF">Publish listing</text>
+    <rect x="1020" y="750" width="290" height="78" rx="7" fill="#ECEFE7" stroke="#D8DAD1"/><text x="1165" y="796">See card in catalogue</text>
+  </g>
+  <g fill="none" stroke="#748272" stroke-width="3" marker-end="url(#arrow)">
+    <path d="M370 389H410"/><path d="M570 428V470"/><path d="M425 519H380"/><path d="M225 558V600"/><path d="M370 649H415"/>
+    <path d="M1140 389H1175"/><path d="M1335 428V470"/><path d="M1190 519H1155"/><path d="M995 558V600"/><path d="M1140 649H1175"/><path d="M1335 688L1290 740"/>
+  </g>
+  <text x="80" y="760" font-family="DM Sans,Arial" font-size="15" fill="#595E54">No results → clear or change filters</text>
+  <text x="850" y="880" font-family="DM Sans,Arial" font-size="15" fill="#595E54">Required fields validate inline. Owner can edit before publishing.</text>
+  <defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#748272"/></marker></defs>
+</svg>

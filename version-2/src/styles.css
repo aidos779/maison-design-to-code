@@ -66,6 +66,11 @@ a {
   font-size: var(--type-nav-size);
   line-height: var(--type-nav-line);
 }
+.desktop-action {
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
 .desktop-links a:hover,
 .menu-toggle:hover,
 .card-action:hover .card-title,
@@ -318,15 +323,52 @@ dialog::backdrop {
   object-fit: cover;
 }
 .enquiry-form,
-.enquiry-form label {
+.enquiry-form label,
+.listing-form,
+.listing-form label {
   display: grid;
   gap: var(--space-12);
 }
-textarea {
+.listing-form {
+  gap: var(--space-12);
+}
+.listing-form label {
+  gap: var(--space-5);
+  font-size: 14px;
+}
+.listing-form input,
+.listing-form select,
+.listing-form textarea,
+.enquiry-form textarea {
   width: 100%;
   border: 1px solid var(--border-subtle);
   background: white;
   padding: 10px;
+  color: var(--text-primary);
+  font: inherit;
+}
+.listing-form input,
+.listing-form select {
+  min-height: 44px;
+}
+.listing-form input[type="file"] {
+  padding: 9px;
+}
+.listing-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-12);
+}
+.listing-success {
+  display: grid;
+  gap: var(--space-12);
+  padding-block: var(--space-20);
+}
+.listing-success h2 {
+  margin: 0;
+}
+.enquiry-form textarea,
+.listing-form textarea {
   resize: vertical;
 }
 @media (min-width: 701px) and (max-width: 1000px) {
@@ -375,6 +417,9 @@ textarea {
   }
   .mobile-links button {
     text-align: left;
+  }
+  .listing-fields {
+    grid-template-columns: 1fr;
   }
   .hero {
     height: 416px;

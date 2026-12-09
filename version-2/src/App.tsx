@@ -13,13 +13,17 @@ import { Navigation } from "./components/Navigation";
 import { ResidenceSearch } from "./components/ResidenceSearch";
 import { PropertyCard, DestinationCard } from "./components/Cards";
 import { Enquiry, Modal } from "./components/Enquiry";
+import { ListingSubmission } from "./components/ListingSubmission";
 
 export default function App() {
   const [draft, change] = useState<Filters>(emptyFilters),
     [filters, setFilters] = useState<Filters>(emptyFilters);
   const [selected, select] = useState<Residence | null>(null),
     [enquiry, setEnquiry] = useState<string | null>(null);
-  const filtered = residences.filter((p) => matches(p, filters));
+  const [listingOpen, setListingOpen] = useState(false);
+  const [ownerListings, setOwnerListings] = useState<Residence[]>([]);
+  const allResidences = [...ownerListings, ...residences];
+  const filtered = allResidences.filter((p) => matches(p, filters));
   function search(f: Filters) {
     change(f);
     setFilters(f);
@@ -30,7 +34,10 @@ export default function App() {
       <a className="skip" href="#main">
         Skip to content
       </a>
-      <Navigation enquire={() => setEnquiry("International residences")} />
+      <Navigation
+        enquire={() => setEnquiry("International residences")}
+        listProperty={() => setListingOpen(true)}
+      />
       <main id="main" className="wrap">
         <section className="hero" aria-labelledby="hero-title">
           <div className="hero-message">
@@ -79,7 +86,7 @@ export default function App() {
             Three settings. Three ways to live.
           </p>
           <div className="destination-grid">
-            {residences.map((p) => (
+            {allResidences.map((p) => (
               <DestinationCard
                 key={p.place}
                 p={p}
@@ -141,6 +148,17 @@ export default function App() {
       {enquiry && (
         <Modal close={() => setEnquiry(null)}>
           <Enquiry subject={enquiry} />
+        </Modal>
+      )}
+      {listingOpen && (
+        <Modal close={() => setListingOpen(false)}>
+          <ListingSubmission
+            publish={(residence) => {
+              setOwnerListings((current) => [residence, ...current]);
+              change(emptyFilters);
+              setFilters(emptyFilters);
+            }}
+          />
         </Modal>
       )}
     </div>
